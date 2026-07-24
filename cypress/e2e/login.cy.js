@@ -1,5 +1,6 @@
 describe('/login', () => {
     it('Must return status code 200', () => {
+        
         cy.request({
             url: '/login',
             method: 'POST',
@@ -21,7 +22,7 @@ describe('/login', () => {
         const body = {
             'email': Cypress.env('EMAIL')
         };
-        
+
         cy.request({
             failOnStatusCode: false,
             url: '/login',
